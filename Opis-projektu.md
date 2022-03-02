@@ -1,4 +1,5 @@
-Aplikacja mobilna lifestyle (trening/dieta)
+Aplikacja mobilna lifestyle (trening/dieta)\
+
 Funkcjonalności:
 1.	Kalendarz z planem treningowym + posiłki w ciągu dnia (powiadomienie o danej godzinie)
 2.	Trening: na każdy dzień tygodnia inny rodzaj treningu, timer odliczający czas ćwiczeń, opis ćwiczeń - jak wykonywać; zdjęcia/animacje
