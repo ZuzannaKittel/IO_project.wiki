@@ -17,7 +17,7 @@ Cztery główne zakładki
 > - Powiadomienia dotyczące posiłków.
 > - Na koniec dnia możliwość wystawienia oceny; aplikacja odpowiednio przyznaje punkty (zakładka „podsumowanie”).
 * Trening: 
-> - Na każdy dzień tygodnia inny rodzaj treningu .
+> - Na każdy dzień tygodnia inny rodzaj treningu.
 > - Timer odliczający czas ćwiczeń.
 > - Opis ćwiczeń - jak wykonywać; do tego zdjęcia/animacje.
 * Przepisy: wybór śniadanie/obiad/kolacja i przykładowe przepisy do każdej kategorii posiłku. 
