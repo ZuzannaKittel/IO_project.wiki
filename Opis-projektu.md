@@ -1,16 +1,17 @@
-
 ***
 1. Skład grupy: Zuzanna Kittel, Antoni Król
-2. Temat projektu: Aplikacja mobilna lifestyle (trening/dieta)
+2. Temat projektu: _Aplikacja mobilna lifestyle_ (trening/dieta)
 3. Rodzaj aplikacji: mobilna - android
 4. Technologia:
    Flutter, Dart, Android Studio/Visual Studio
    Baza danych: sqflite, drift, firebase??
 
+***
+
 5. Funkcjonalności:
+
 Na początku należy ustalić swój cel: ile czasu tygodniowo chcemy poświęcić na trening, jaką dietę preferujemy, jej kaloryczność itd.
-Cztery główne zakładki (podkreślone)
-* 	Kalendarz uwzględniający plan treningowy + posiłki w ciągu dnia.
+Cztery główne zakładki* 	Kalendarz uwzględniający plan treningowy + posiłki w ciągu dnia.
 > - Treningi rozpisane na konkretne dni; wybranie ćwiczenia odsyła do zakładki „trening” i jego opisu.
 > - Powiadomienia dotyczące posiłków.
 > - Na koniec dnia możliwość wystawienia oceny; aplikacja odpowiednio przyznaje punkty (zakładka „podsumowanie”).
@@ -23,4 +24,4 @@ Cztery główne zakładki (podkreślone)
 > - Aktywność tygodnia; ile % celu udało się zrealizować, co powinno zostać poprawione, co osiągnęliśmy.
 > - System nagród/odznak; codzienne realizowanie treningów i odpowiednich posiłków stopniowo wypełnia pasek punktów.
 
-
+***
