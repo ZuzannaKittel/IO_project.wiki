@@ -11,6 +11,7 @@
 5. Funkcjonalności:
 
 Na początku należy ustalić swój cel: ile czasu tygodniowo chcemy poświęcić na trening, jaką dietę preferujemy, jej kaloryczność itd.
+
 Cztery główne zakładki
 * Kalendarz uwzględniający plan treningowy + posiłki w ciągu dnia.
 > - Treningi rozpisane na konkretne dni; wybranie ćwiczenia odsyła do zakładki „trening” i jego opisu.
